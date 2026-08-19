@@ -1,0 +1,167 @@
+{
+  "source": "Collected 2026-08-16 by the (since removed) guideline scraper from uspreventiveservicestaskforce.org and nice.org.uk. Frozen here because out-of-scope eval queries must come from a source outside this project, not be written by its author.",
+  "uspstf_topics": [
+    {
+      "title": "Celiac Disease: Screening",
+      "topic": "Celiac Disease",
+      "grade": "I",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/celiac-disease-screening"
+    },
+    {
+      "title": "Peripheral Artery Disease and Cardiovascular Disease: Screening and Risk Assessment With the Ankle-Brachial Index",
+      "topic": "Peripheral Artery Disease and Cardiovascular Disease",
+      "grade": "I",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/peripheral-artery-disease-in-adults-screening-with-the-ankle-brachial-index"
+    },
+    {
+      "title": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults: Preventive Medication",
+      "topic": "Statin Use for the Primary Prevention of Cardiovascular Disease in Adults",
+      "grade": "B",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/statin-use-in-adults-preventive-medication"
+    },
+    {
+      "title": "Cardiovascular Disease: Risk Assessment With Nontraditional Risk Factors",
+      "topic": "Cardiovascular Disease",
+      "grade": "I",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cardiovascular-disease-screening-using-nontraditional-risk-assessment"
+    },
+    {
+      "title": "Enhanced Risk Assessment for Cardiovascular Disease: Coronary Artery Calcium Scoring",
+      "topic": "Enhanced Risk Assessment for Cardiovascular Disease",
+      "grade": "",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/draft-update-summary/cardiovascular-disease-enhanced-risk-assessment-non-traditional-risk-factors"
+    },
+    {
+      "title": "Aspirin Use to Prevent Cardiovascular Disease: Preventive Medication",
+      "topic": "Aspirin Use to Prevent Cardiovascular Disease",
+      "grade": "C",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/aspirin-to-prevent-cardiovascular-disease-preventive-medication"
+    },
+    {
+      "title": "Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer: Preventive Medication",
+      "topic": "Vitamin, Mineral, and Multivitamin Supplementation to Prevent Cardiovascular Disease and Cancer",
+      "grade": "D",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/vitamin-supplementation-to-prevent-cvd-and-cancer-preventive-medication"
+    },
+    {
+      "title": "Cardiovascular Disease Risk: Screening With Electrocardiography",
+      "topic": "Cardiovascular Disease Risk",
+      "grade": "D",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/cardiovascular-disease-risk-screening-with-electrocardiography"
+    },
+    {
+      "title": "Chronic Obstructive Pulmonary Disease: Screening",
+      "topic": "Chronic Obstructive Pulmonary Disease",
+      "grade": "D",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/chronic-obstructive-pulmonary-disease-screening"
+    },
+    {
+      "title": "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults: Behavioral Interventions",
+      "topic": "Weight Loss to Prevent Obesity-Related Morbidity and Mortality in Adults",
+      "grade": "B",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-adults-interventions"
+    },
+    {
+      "title": "Chronic Kidney Disease: Screening",
+      "topic": "Chronic Kidney Disease",
+      "grade": "",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/draft-update-summary/chronic-kidney-disease-screening"
+    },
+    {
+      "title": "Latent Tuberculosis Infection in Adults: Screening",
+      "topic": "Latent Tuberculosis Infection in Adults",
+      "grade": "B",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/latent-tuberculosis-infection-screening"
+    },
+    {
+      "title": "Hormone Therapy in Postmenopausal Persons: Primary Prevention of Chronic Conditions",
+      "topic": "Hormone Therapy in Postmenopausal Persons",
+      "grade": "D",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/menopausal-hormone-therapy-preventive-medication"
+    },
+    {
+      "title": "Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults With Cardiovascular Risk Factors: Behavioral Counseling Interventions",
+      "topic": "Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults With Cardiovascular Risk Factors",
+      "grade": "B",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-diet-and-physical-activity-counseling-adults-with-high-risk-of-cvd"
+    },
+    {
+      "title": "Thyroid Dysfunction: Screening",
+      "topic": "Thyroid Dysfunction",
+      "grade": "I",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/thyroid-dysfunction-screening"
+    },
+    {
+      "title": "Healthy Diet, Physical Activity, and/or Weight Loss to Prevent Cardiovascular Disease in Adults: Behavioral Counseling Interventions",
+      "topic": "Healthy Diet, Physical Activity, and/or Weight Loss to Prevent Cardiovascular Disease in Adults",
+      "grade": "",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/draft-update-summary/behavioral-counseling-interventions-promote-healthy-diet-physical-activity-weight-loss-prevent-cardiovascular-disease-adults"
+    },
+    {
+      "title": "Healthy Weight and Weight Gain In Pregnancy: Behavioral Counseling Interventions",
+      "topic": "Healthy Weight and Weight Gain In Pregnancy",
+      "grade": "B",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-weight-and-weight-gain-during-pregnancy-behavioral-counseling-interventions"
+    },
+    {
+      "title": "High Body Mass Index in Children and Adolescents: Interventions",
+      "topic": "High Body Mass Index in Children and Adolescents",
+      "grade": "B",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/obesity-in-children-and-adolescents-screening"
+    },
+    {
+      "title": "Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults Without Cardiovascular Disease Risk Factors: Behavioral Counseling Interventions",
+      "topic": "Healthy Diet and Physical Activity for Cardiovascular Disease Prevention in Adults Without Cardiovascular Disease Risk Factors",
+      "grade": "C",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/healthy-lifestyle-and-physical-activity-for-cvd-prevention-adults-without-known-risk-factors-behavioral-counseling"
+    },
+    {
+      "title": "Bacterial Vaginosis in Pregnant Persons to Prevent Preterm Delivery: Screening",
+      "topic": "Bacterial Vaginosis in Pregnant Persons to Prevent Preterm Delivery",
+      "grade": "D",
+      "url": "https://www.uspreventiveservicestaskforce.org/uspstf/recommendation/bacterial-vaginosis-in-pregnancy-to-prevent-preterm-delivery-screening"
+    }
+  ],
+  "nice_non_diabetes": [
+    {
+      "title": "Hypertension in adults: diagnosis and management",
+      "ref": "NG136"
+    },
+    {
+      "title": "Routine preoperative tests for elective surgery",
+      "ref": "NG45"
+    },
+    {
+      "title": "Cardiometabolic disease prevention and treatment guidelines",
+      "ref": "gid-hub10002"
+    },
+    {
+      "title": "Cardiovascular disease: risk assessment and reduction, including lipid modification",
+      "ref": "NG238"
+    },
+    {
+      "title": "Women's and reproductive health guidelines",
+      "ref": "gid-hub10001"
+    },
+    {
+      "title": "Cardiovascular disease prevention",
+      "ref": "PH25"
+    },
+    {
+      "title": "Neuropathic pain in adults: pharmacological management in non-specialist settings",
+      "ref": "CG173"
+    },
+    {
+      "title": "Depression in adults with a chronic physical health problem: recognition and management",
+      "ref": "CG91"
+    },
+    {
+      "title": "Intravenous fluid therapy in adults in hospital",
+      "ref": "CG174"
+    },
+    {
+      "title": "Pancreatic islet cell transplantation",
+      "ref": "ipg13"
+    }
+  ]
+}

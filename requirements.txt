@@ -1,0 +1,29 @@
+# AI Clinical Decision Support Lite — pinned to the versions this was built and
+# tested against (Python 3.10, Windows). Install with:
+#     pip install -r requirements.txt
+
+# --- Day 1: ingestion -------------------------------------------------------
+pypdf==6.16.1                 # PDF outline (section structure) + page text
+pdfplumber==0.11.10           # layout-accurate page text extraction
+
+# --- Days 1-2: embeddings, vector store, retrieval --------------------------
+sentence-transformers==5.4.1  # bi-encoder embeddings + cross-encoder reranker
+torch==2.7.0                  # sentence-transformers backend
+transformers==5.6.2
+chromadb==1.5.9               # persistent vector database
+numpy==2.1.3
+rank-bm25==0.2.2              # lexical arm of hybrid retrieval
+
+# --- Day 3: grounded generation --------------------------------------------
+anthropic==0.122.0            # Claude API client (structured outputs)
+
+# --- Config / schemas -------------------------------------------------------
+pydantic==2.13.3
+
+# --- Day 5: demo UI ---------------------------------------------------------
+streamlit==1.61.1
+
+# --- Corpus management (cdss/resolve.py) ------------------------------------
+# Resolves a NICE guidance reference to its PDF URL when the corpus changes.
+requests==2.32.3
+beautifulsoup4==4.14.3

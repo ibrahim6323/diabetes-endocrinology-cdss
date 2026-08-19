@@ -1,0 +1,1259 @@
+{
+  "splits": {
+    "calibration": {
+      "total": 76,
+      "by_kind": {
+        "known_item": 56,
+        "clinical": 7,
+        "negative": 13
+      },
+      "answerable": 63,
+      "not_answerable": 13,
+      "ambiguous": 0
+    },
+    "validation": {
+      "total": 81,
+      "by_kind": {
+        "known_item": 52,
+        "clinical": 15,
+        "negative": 14
+      },
+      "answerable": 67,
+      "not_answerable": 14,
+      "ambiguous": 0
+    },
+    "test": {
+      "total": 98,
+      "by_kind": {
+        "known_item": 60,
+        "clinical": 22,
+        "negative": 16
+      },
+      "answerable": 82,
+      "not_answerable": 16,
+      "ambiguous": 0
+    },
+    "challenge": {
+      "total": 20,
+      "by_kind": {
+        "challenge": 20
+      },
+      "answerable": 4,
+      "not_answerable": 12,
+      "ambiguous": 4
+    }
+  },
+  "exact_duplicates": [],
+  "near_duplicates": [
+    {
+      "a": "ki-087",
+      "b": "ki-095",
+      "jaccard": 0.857,
+      "splits": [
+        "calibration",
+        "validation"
+      ],
+      "a_text": "Monitoring frequencies for people with non-proliferative diabetic retinopathy",
+      "b_text": "Non-proliferative diabetic retinopathy: monitoring frequencies"
+    }
+  ],
+  "source_overlap": [
+    {
+      "id": "ki-000",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Access to SGLT-2 inhibitors"
+    },
+    {
+      "id": "ki-001",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Adding or increasing insulin"
+    },
+    {
+      "id": "ki-002",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Addressing inequalities in use of SGLT-2 inhibitors"
+    },
+    {
+      "id": "ki-003",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Antenatal care for women with diabetes"
+    },
+    {
+      "id": "ki-004",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Antithyroid drugs for people with hyperthyroidism"
+    },
+    {
+      "id": "ki-005",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Assessing response to treatment"
+    },
+    {
+      "id": "ki-006",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Assessing risk before starting medicines"
+    },
+    {
+      "id": "ki-007",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Assessing the risk of a diabetic foot problem"
+    },
+    {
+      "id": "ki-008",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Atherosclerotic cardiovascular disease"
+    },
+    {
+      "id": "ki-009",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Barriers to achieving blood glucose targets before and during pregnancy"
+    },
+    {
+      "id": "ki-010",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Benefits outweigh the risk of adverse events"
+    },
+    {
+      "id": "ki-011",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Blood glucose and plasma glucose"
+    },
+    {
+      "id": "ki-012",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Blood glucose management"
+    },
+    {
+      "id": "ki-013",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Blood pressure management"
+    },
+    {
+      "id": "ki-014",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Calculated or fixed strategy for radioactive iodine"
+    },
+    {
+      "id": "ki-015",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Care across all settings"
+    },
+    {
+      "id": "ki-016",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Care within 24 hours of a person with diabetic foot problems being admitted to hospital, or the detection of diabetic foot problems (if the person is already in hospital)"
+    },
+    {
+      "id": "ki-017",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Caring for adults with type 1 diabetes in hospital"
+    },
+    {
+      "id": "ki-018",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Cataract surgery for people with diabetic retinopathy or diabetic macular oedema"
+    },
+    {
+      "id": "ki-019",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Central retinal thickness of 400 micrometres or more"
+    },
+    {
+      "id": "ki-020",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Central retinal thickness of less than 400 micrometres"
+    },
+    {
+      "id": "ki-021",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Children and young people"
+    },
+    {
+      "id": "ki-022",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Choice of antibiotic, dose frequency, route of administration and course length"
+    },
+    {
+      "id": "ki-023",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Choosing a preparation"
+    },
+    {
+      "id": "ki-024",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Choosing a specific medicine"
+    },
+    {
+      "id": "ki-025",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Choosing a type of insulin"
+    },
+    {
+      "id": "ki-026",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Choosing the appropriate glucose-lowering agent"
+    },
+    {
+      "id": "ki-027",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Clinical features for distinguishing between type 1 diabetes and other types of diabetes"
+    },
+    {
+      "id": "ki-028",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Continuous glucose monitor sensor adhesive to prevent sensitivities"
+    },
+    {
+      "id": "ki-029",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Continuous glucose monitoring"
+    },
+    {
+      "id": "ki-030",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Continuous glucose monitoring in children with type 1 diabetes"
+    },
+    {
+      "id": "ki-031",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Control of cardiovascular risk"
+    },
+    {
+      "id": "ki-032",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Delivering panretinal photocoagulation effectively"
+    },
+    {
+      "id": "ki-033",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diabetic foot infection"
+    },
+    {
+      "id": "ki-034",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diabetic foot problem"
+    },
+    {
+      "id": "ki-035",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diabetic foot problems"
+    },
+    {
+      "id": "ki-036",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diabetic foot ulcer"
+    },
+    {
+      "id": "ki-037",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diabetic macular oedema"
+    },
+    {
+      "id": "ki-038",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diagnosing and managing hypertension"
+    },
+    {
+      "id": "ki-039",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diagnosing, managing and monitoring thyroid enlargement with normal thyroid function"
+    },
+    {
+      "id": "ki-040",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diagnosis and early care plan"
+    },
+    {
+      "id": "ki-041",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Diagnostic test accuracy for monitoring disease progression"
+    },
+    {
+      "id": "ki-042",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Discussing and offering treatment for diabetic macular oedema"
+    },
+    {
+      "id": "ki-043",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Discussing diagnosis and treatment options"
+    },
+    {
+      "id": "ki-044",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Dose of liraglutide, dulaglutide or empagliflozin"
+    },
+    {
+      "id": "ki-045",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "DPP-4 inhibitors (for people not taking a GLP-1 receptor agonist or tirzepatide)"
+    },
+    {
+      "id": "ki-046",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "DPP-4 inhibitors, sulfonylureas, pioglitazone and insulin"
+    },
+    {
+      "id": "ki-047",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Duration of treatment"
+    },
+    {
+      "id": "ki-048",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Education and information"
+    },
+    {
+      "id": "ki-049",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Effectiveness of different treatment strategies for non-proliferative diabetic retinopathy"
+    },
+    {
+      "id": "ki-050",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Effectiveness of glucose-lowering agents used to manage blood glucose levels in children and young people with type 2 diabetes"
+    },
+    {
+      "id": "ki-051",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Effectiveness of treatments for diabetic macular oedema before, during or after cataract surgery"
+    },
+    {
+      "id": "ki-052",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Effectiveness of treatments for non-proliferative diabetic retinopathy before, during or after cataract surgery"
+    },
+    {
+      "id": "ki-053",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Effects of a rapid reduction in HbA1c"
+    },
+    {
+      "id": "ki-054",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "eGFR above 20 ml/min/1.73 m2 and up to 30 ml/min/1.73 m2"
+    },
+    {
+      "id": "ki-055",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "eGFR below 20 ml/min/1.73 m2"
+    },
+    {
+      "id": "ki-056",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Fluid therapy for diabetic ketoacidosis"
+    },
+    {
+      "id": "ki-057",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Follow-up and monitoring of hyperthyroidism"
+    },
+    {
+      "id": "ki-058",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Follow-up and monitoring of primary hypothyroidism"
+    },
+    {
+      "id": "ki-059",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "For people with diabetic macular oedema"
+    },
+    {
+      "id": "ki-060",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "GLP-1 receptor agonists and tirzepatide"
+    },
+    {
+      "id": "ki-061",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Glucose-lowering agents for managing blood glucose levels in children and young people with type 2 diabetes"
+    },
+    {
+      "id": "ki-062",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "HbA1c measurement and targets"
+    },
+    {
+      "id": "ki-063",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "How the recommendation might affect practice"
+    },
+    {
+      "id": "ki-064",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Hypoglycaemia awareness and management"
+    },
+    {
+      "id": "ki-065",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Imaging techniques for monitoring diabetic retinopathy and diabetic macular oedema"
+    },
+    {
+      "id": "ki-067",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Information for people with thyroid disease, their families and carers"
+    },
+    {
+      "id": "ki-068",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Information that should be available to all people involved in the care of people with diabetic retinopathy"
+    },
+    {
+      "id": "ki-069",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Initial management in primary/non-specialist care for people with thyrotoxicosis"
+    },
+    {
+      "id": "ki-070",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Introducing medicines in a stepwise manner"
+    },
+    {
+      "id": "ki-071",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Investigating non-malignant thyroid enlargement with normal thyroid function"
+    },
+    {
+      "id": "ki-072",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Investigating suspected thyroid dysfunction"
+    },
+    {
+      "id": "ki-073",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Involving people in medicine discussions"
+    },
+    {
+      "id": "ki-074",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Ketone monitoring and managing diabetic ketoacidosis"
+    },
+    {
+      "id": "ki-075",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Key facts and figures"
+    },
+    {
+      "id": "ki-076",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Levothyroxine starting dose"
+    },
+    {
+      "id": "ki-077",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Managing and monitoring subclinical hyperthyroidism"
+    },
+    {
+      "id": "ki-078",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Managing and monitoring subclinical hypothyroidism"
+    },
+    {
+      "id": "ki-079",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Managing diabetes to support best eye care"
+    },
+    {
+      "id": "ki-080",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Managing non-malignant thyroid enlargement"
+    },
+    {
+      "id": "ki-081",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Managing primary hypothyroidism"
+    },
+    {
+      "id": "ki-082",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Managing the risk of developing a diabetic foot problem"
+    },
+    {
+      "id": "ki-083",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Maximum tolerated dose"
+    },
+    {
+      "id": "ki-084",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Medicines for people who cannot take metformin"
+    },
+    {
+      "id": "ki-085",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Metformin and SGLT-2 inhibitors"
+    },
+    {
+      "id": "ki-086",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Modified compared to standard-release metformin"
+    },
+    {
+      "id": "ki-087",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Monitoring frequencies for people with non-proliferative diabetic retinopathy"
+    },
+    {
+      "id": "ki-088",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Monitoring frequencies for people with proliferative diabetic retinopathy or diabetic macular oedema"
+    },
+    {
+      "id": "ki-089",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Monitoring thyroid enlargement"
+    },
+    {
+      "id": "ki-090",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Most effective and acceptable method of delivering panretinal photocoagulation"
+    },
+    {
+      "id": "ki-091",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Multiple daily injections"
+    },
+    {
+      "id": "ki-092",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "No relevant comorbidity"
+    },
+    {
+      "id": "ki-093",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Non-cystic nodules/multinodular goitre"
+    },
+    {
+      "id": "ki-094",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Non-proliferative diabetic retinopathy"
+    },
+    {
+      "id": "ki-095",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Non-proliferative diabetic retinopathy: monitoring frequencies"
+    },
+    {
+      "id": "ki-096",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Not combining a DPP-4 inhibitor and a GLP-1 agonist"
+    },
+    {
+      "id": "ki-097",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Note on body mass index"
+    },
+    {
+      "id": "ki-098",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Number of appointments related to these medicines"
+    },
+    {
+      "id": "ki-099",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Optical coherence tomography for the detection of diabetic macular oedema"
+    },
+    {
+      "id": "ki-100",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Other licensed treatments"
+    },
+    {
+      "id": "ki-101",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Other prognostic factors"
+    },
+    {
+      "id": "ki-102",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Painful diabetic neuropathy"
+    },
+    {
+      "id": "ki-103",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People already on standard-release metformin"
+    },
+    {
+      "id": "ki-104",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People living with obesity"
+    },
+    {
+      "id": "ki-105",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with a relatively lower risk of cardiovascular disease"
+    },
+    {
+      "id": "ki-106",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with atherosclerotic cardiovascular disease"
+    },
+    {
+      "id": "ki-107",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with chronic kidney disease"
+    },
+    {
+      "id": "ki-108",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with early onset type 2 diabetes"
+    },
+    {
+      "id": "ki-109",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with frailty"
+    },
+    {
+      "id": "ki-110",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with heart failure (any ejection fraction unless specified)"
+    },
+    {
+      "id": "ki-111",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with type 2 diabetes and no relevant comorbidities"
+    },
+    {
+      "id": "ki-112",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "People with type 2 diabetes and no relevant comorbidity"
+    },
+    {
+      "id": "ki-113",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Postnatal treatment for women diagnosed with gestational diabetes"
+    },
+    {
+      "id": "ki-114",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Preconception care for women with diabetes: insulin pump therapy and real-time continuous glucose monitoring"
+    },
+    {
+      "id": "ki-115",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Preconception planning and care"
+    },
+    {
+      "id": "ki-116",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Preventing diabetic ketoacidosis when taking SGLT-2 inhibitors"
+    },
+    {
+      "id": "ki-117",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Prognostic factors for the progression of non-proliferative diabetic retinopathy to proliferative diabetic retinopathy, diabetic macular oedema or macular ischaemia"
+    },
+    {
+      "id": "ki-118",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Proliferative diabetic retinopathy"
+    },
+    {
+      "id": "ki-119",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Proliferative diabetic retinopathy and tractional retinal detachment"
+    },
+    {
+      "id": "ki-120",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Proliferative diabetic retinopathy or diabetic macular oedema"
+    },
+    {
+      "id": "ki-121",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Proliferative retinopathy with no retinal detachment"
+    },
+    {
+      "id": "ki-122",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Rapid, substantial reductions in HbA1c"
+    },
+    {
+      "id": "ki-123",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Rate of fluid administration"
+    },
+    {
+      "id": "ki-124",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Referral for islet or pancreas transplantation"
+    },
+    {
+      "id": "ki-125",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Reviewing other medicines"
+    },
+    {
+      "id": "ki-126",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Risk of fetal death for women with diabetes"
+    },
+    {
+      "id": "ki-127",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Self-monitoring of capillary blood glucose"
+    },
+    {
+      "id": "ki-128",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Severe proliferative diabetic retinopathy and severe vitreous haemorrhage"
+    },
+    {
+      "id": "ki-129",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Severity of retinopathy, HbA1c levels and blood pressure"
+    },
+    {
+      "id": "ki-130",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Sick day rules"
+    },
+    {
+      "id": "ki-131",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Starting an insulin-based treatment"
+    },
+    {
+      "id": "ki-132",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Structured education programmes"
+    },
+    {
+      "id": "ki-133",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Sulfonylureas and insulin"
+    },
+    {
+      "id": "ki-134",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Sulfonylureas and pioglitazone"
+    },
+    {
+      "id": "ki-135",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Sulfonylureas or pioglitazone"
+    },
+    {
+      "id": "ki-136",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Sulfonylureas, pioglitazone and insulin"
+    },
+    {
+      "id": "ki-137",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Support and individualised care"
+    },
+    {
+      "id": "ki-138",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Table 1 Antibiotics for mild diabetic foot infection in adults aged 18 years and over"
+    },
+    {
+      "id": "ki-139",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Table 2 Antibiotics for moderate or severe diabetic foot infection in adults aged 18 years and over"
+    },
+    {
+      "id": "ki-140",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Tailoring care to a person's needs"
+    },
+    {
+      "id": "ki-141",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Testing for gestational diabetes"
+    },
+    {
+      "id": "ki-142",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Tests for people with confirmed primary hypothyroidism"
+    },
+    {
+      "id": "ki-144",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Tests when thyroid dysfunction is suspected"
+    },
+    {
+      "id": "ki-145",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "The effects of stopping or switching medicines to control blood glucose levels"
+    },
+    {
+      "id": "ki-146",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "The use of C-peptide in diagnosing diabetes"
+    },
+    {
+      "id": "ki-147",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Thresholds for adding liraglutide, dulaglutide, or empagliflozin to metformin"
+    },
+    {
+      "id": "ki-148",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Timeframes for panretinal photocoagulation"
+    },
+    {
+      "id": "ki-149",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Total fluid requirement"
+    },
+    {
+      "id": "ki-150",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treating all active pathologies in each eye"
+    },
+    {
+      "id": "ki-151",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treatment for adults with Graves' disease"
+    },
+    {
+      "id": "ki-152",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treatment for adults with toxic nodular goitre"
+    },
+    {
+      "id": "ki-153",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treatment for children and young people with Graves' disease or toxic nodular goitre"
+    },
+    {
+      "id": "ki-154",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treatment strategies for centre-involving diabetic macular oedema"
+    },
+    {
+      "id": "ki-155",
+      "split": "test",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treatment strategies for non-centre-involving clinically significant diabetic macular oedema"
+    },
+    {
+      "id": "ki-156",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Treatment strategies for non-proliferative and proliferative diabetic retinopathy"
+    },
+    {
+      "id": "ki-157",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Type 1 diabetes"
+    },
+    {
+      "id": "ki-158",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Ultrasound guidance for fine needle aspiration"
+    },
+    {
+      "id": "ki-159",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Under 18 or pregnant people with non-proliferative diabetic retinopathy, proliferative diabetic retinopathy or diabetic macular oedema"
+    },
+    {
+      "id": "ki-160",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Use of routinely collected real-world data to examine the effectiveness and cost effectiveness of continuous glucose monitoring"
+    },
+    {
+      "id": "ki-161",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Using this guideline"
+    },
+    {
+      "id": "ki-162",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Very low carbohydrate and ketogenic diets"
+    },
+    {
+      "id": "ki-163",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Weekly treatment with glucose-lowering agents for managing blood glucose levels"
+    },
+    {
+      "id": "ki-164",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "When to add, switch or stop treatment"
+    },
+    {
+      "id": "ki-165",
+      "split": "calibration",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "When to stop contact casting for acute Charcot arthropathy"
+    },
+    {
+      "id": "ki-166",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Why this is important"
+    },
+    {
+      "id": "ki-167",
+      "split": "validation",
+      "kind": "known_item",
+      "coverage": 1.0,
+      "query": "Wider access to SGLT-2 inhibitors is likely to reduce health inequalities"
+    },
+    {
+      "id": "cl-dev-21",
+      "split": "calibration",
+      "kind": "clinical",
+      "coverage": 1.0,
+      "query": "How is diabetic macular oedema treated?"
+    },
+    {
+      "id": "cl-test-05",
+      "split": "test",
+      "kind": "clinical",
+      "coverage": 1.0,
+      "query": "When is a continuous subcutaneous insulin infusion pump appropriate?"
+    },
+    {
+      "id": "cl-dev-13",
+      "split": "validation",
+      "kind": "clinical",
+      "coverage": 0.857,
+      "query": "What insulin should a newly diagnosed child with type 1 diabetes start on?"
+    },
+    {
+      "id": "cl-test-12",
+      "split": "test",
+      "kind": "clinical",
+      "coverage": 0.857,
+      "query": "When should anti-VEGF treatment be considered for diabetic eye disease?"
+    }
+  ],
+  "section_overlap": [],
+  "threshold_leakage": {
+    "calibration_items": 76,
+    "test_items": 118,
+    "id_intersection": [],
+    "development_seen_queries_in_test": []
+  }
+}

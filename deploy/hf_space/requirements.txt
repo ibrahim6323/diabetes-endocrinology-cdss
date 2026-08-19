@@ -1,0 +1,14 @@
+# Hugging Face Space runtime.
+# Torch is provided by the Space image; pinning it here would force a slow
+# reinstall. Pillow is pinned because an unpinned upgrade leaves a mixed PIL
+# tree that fails inside torchvision.
+pypdf==6.16.1
+pdfplumber==0.11.10
+rank-bm25==0.2.2
+sentence-transformers>=3.0
+chromadb>=1.0
+anthropic>=0.60
+pydantic>=2.7
+pillow==11.3.0
+requests>=2.31
+beautifulsoup4>=4.12
